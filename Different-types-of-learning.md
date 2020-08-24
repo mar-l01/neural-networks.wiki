@@ -1,0 +1,5 @@
+Depending on the application, neural networks are trained in different ways:
+- __Supervised learning__: Training is done with a pairs of input/label data, meaning each input to a neural networks has a label, which the neural network should learn to predict. For example, if the input data is an image of a car, the label would be 'Car'.
+- __Unsupervised learning__: In contrast to supervised learning, this learning type simply relies on the input data. It tries to figure out dependencies in the input data-set to predict an output.
+- __Semi-supervised learning__: As the name implies, this learning type is a mix of both learning types described above.
+- __Reinforcement learning__: An agent learns to  move in an unknown environment by receiving rewards for each action. The higher the reward, the better his action is/was. This way, the agent learns the best way to move by maximizing its reward.
