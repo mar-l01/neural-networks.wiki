@@ -1,0 +1,1 @@
+This guide will give interested people a quick introduction into the basics of neural networks. Neural networks evolve over time. Given enough samples of input data, they are able to learn an internal representation of that data, that allows them to predict the desired output.
