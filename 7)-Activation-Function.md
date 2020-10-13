@@ -1,0 +1,1 @@
+An activation function of a single neuron is applied to the weighted sum of inputs of this particular neuron and hence computes the output of a neuron. Various activation functions exist. Some of them will be presented in the following:
